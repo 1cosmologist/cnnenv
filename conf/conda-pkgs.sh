@@ -9,11 +9,11 @@ conda config --set solver libmamba
 conda config --set channel_priority flexible
 conda install --yes -c conda-forge -c anaconda -c nvidia -c defaults \
     astropy \
-    camb \
+    cmocean \
     cuda-nvcc \
     cudatoolkit \
-    emcee \
     fitsio \
+    flax \
     gputil \
     healpy \
     ipython \
@@ -23,11 +23,9 @@ conda install --yes -c conda-forge -c anaconda -c nvidia -c defaults \
     jupyter \
     matplotlib \
     numpy \
+    optax \
     scipy \
-    numba \
-    pygtc \
     pysm3 \
-    namaster \
     tqdm \
     meson \
  

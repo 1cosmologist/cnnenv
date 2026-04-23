@@ -9,10 +9,8 @@ conda config --set solver libmamba
 conda config --set channel_priority flexible
 conda install --yes -c conda-forge -c anaconda -c apple -c defaults \
     astropy \
-    camb \
     cfitsio \
-    cython \
-    emcee \
+    flax \
     fftw \
     gsl \
     healpy \
@@ -24,8 +22,8 @@ conda install --yes -c conda-forge -c anaconda -c apple -c defaults \
     mpi4py \
     numpy \
     namaster \
+    optax \
     scipy \
-    numba \
     pkg-config \
     pygtc \
     pysm3 \

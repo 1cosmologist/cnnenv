@@ -6,7 +6,7 @@ while getopts "v" opt; do
 	   ;;
     esac
 done
-echo Starting cmbenv installation at $(date)
+echo Starting cnnenv installation at $(date)
 SECONDS=0
 
 # Defaults
@@ -29,8 +29,8 @@ INSTALLPKGS=$CONFDIR/$PKGS-pkgs.sh
 export PATH=$CONDADIR/bin:$PATH
 
 # Set installation directories
-CMBENV=$PREFIX/$CMBENVVERSION
-CONDADIR=$CMBENV/conda
+CNNENV=$PREFIX/$CNNENVVERSION
+CONDADIR=$CNNENV/conda
 
 # Install conda root environment
 echo Installing conda root environment at $(date)

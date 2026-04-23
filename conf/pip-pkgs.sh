@@ -3,7 +3,7 @@ echo Installing pip packages at $(date)
 
 # see https://docs.nersc.gov/development/languages/python/parallel-python/
 pip install --force --no-cache-dir --no-binary=mpi4py mpi4py
-pip install cython
+# pip install cython
 
 git clone git@github.com:1cosmologist/skytools.git skytools
 cd skytools
